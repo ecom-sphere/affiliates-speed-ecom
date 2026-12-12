@@ -111,11 +111,10 @@
     <tr><td>Speedfly mensuel</td><td>27 €/mois</td><td class="c">8,10 €/mois</td><td>Récurrent, 6 mois max</td></tr>
     <tr><td>Speedfly annuel</td><td>197 €/an</td><td class="c">59,10 €</td><td>Une seule fois</td></tr>
     <tr><td>Speedfly Lifetime</td><td>397 €</td><td class="c">119,10 €</td><td>Une seule fois</td></tr>
-    <tr><td>La Sphère</td><td>49 €/mois</td><td class="c">14,70 €/mois</td><td>Tant que le membre reste abonné</td></tr>
     <tr><td>Plan de Lancement</td><td>29 €</td><td class="c">8,70 €</td><td>Une seule fois</td></tr>
     <tr><td>Audit de boutique</td><td>49 €</td><td class="c">14,70 €</td><td>Une seule fois</td></tr>
   </table>
-  <div class="note"><b>À retenir :</b> Speedfly mensuel est limité à 6 mois. Speedfly annuel, Lifetime, Plan de lancement et Audit sont rémunérés une fois. <span class="g">La Sphère</span> rapporte 14,70 € chaque mois, tant que ton filleul reste abonné. L'essai de 14 jours ne génère pas de commission : elle est due au premier paiement réel.</div>
+  <div class="note"><b>À retenir :</b> Speedfly mensuel est limité à 6 mois. Speedfly annuel, Lifetime, Plan de lancement et Audit sont rémunérés une fois. L'essai de 14 jours ne génère pas de commission : elle est due au premier paiement réel.</div>
 </div></section>
 
 <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
@@ -130,7 +129,7 @@
       <div class="sub">commissions uniques + récurrent cumulé</div>
       <div class="sim-line"><span>Commissions uniques</span><span class="num" id="sim-uniq">0 €</span></div>
       <div class="sim-line"><span>Récurrent par mois</span><span class="num" id="sim-rec">0 €</span></div>
-      <div class="sim-foot">Le récurrent inclut La Sphère tant que le membre reste abonné, et Speedfly mensuel pendant 6 mois. Estimation indicative, pas une promesse de gains.</div>
+      <div class="sim-foot">Le récurrent correspond à Speedfly mensuel, pendant 6 mois par filleul. Estimation indicative, pas une promesse de gains.</div>
     </div>
   </div></div>
 </div></section>
@@ -174,7 +173,6 @@
     {id:'lifetime',label:'Ventes Speedfly Lifetime',sub:'119,10 € une fois',c:119.10,kind:'uniq'},
     {id:'annuel',label:'Ventes Speedfly annuel',sub:'59,10 € une fois',c:59.10,kind:'uniq'},
     {id:'mensuel',label:'Abonnés Speedfly mensuel',sub:'8,10 €/mois pendant 6 mois',c:8.10,kind:'rec6'},
-    {id:'ecom',label:'Abonnés La Sphère',sub:'14,70 €/mois tant qu’ils restent abonnés',c:14.70,kind:'rec'},
     {id:'audit',label:'Audits de boutique',sub:'14,70 € une fois',c:14.70,kind:'uniq'},
     {id:'plan',label:'Plans de lancement',sub:'8,70 € une fois',c:8.70,kind:'uniq'}
   ];
@@ -210,7 +208,7 @@
   });
   box.addEventListener('input',calc);
   // valeurs de demonstration
-  document.getElementById('q-lifetime').value=2; document.getElementById('q-ecom').value=3; calc();
+  document.getElementById('q-lifetime').value=2; calc();
   function copyKit(btn){var t=btn.parentElement.querySelector('.txt').innerText;navigator.clipboard.writeText(t).then(function(){var o=btn.textContent;btn.textContent='Copié';setTimeout(function(){btn.textContent=o;},1500);});}
 </script>
 </body>
